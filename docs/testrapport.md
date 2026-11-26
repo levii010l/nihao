@@ -18,10 +18,10 @@ en altijd op een **telefoon**.
 
 | Code | Scenario | Bijbehorende eis |
 | --- | --- | --- |
-| T1 |  | E |
-| T2 |  | E |
-| T3 |  | E |
-| T4 |  | E |
+| T1 | Voeg extra toppings toe | E |
+| T2 | Bestel meer dan 1 gerecht | E |
+| T3 | typ een geen valide adres | E |
+| T4 | bestel meerdere keren hetzelfde gerecht in 1x | E |
 | T5 |  | E |
 
 ---
