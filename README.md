@@ -1,8 +1,8 @@
 # Team
-**Atakan** - Database, PHP
-**Levi** - Backend
-**Maurits** - CSS, HTML
-**Youri** - Design
+- **Atakan** - Database, PHP
+- **Levi** - Backend
+- **Maurits** - CSS, HTML
+- **Youri** - Design
 
 # GLR Beroeps2 Starter
 
