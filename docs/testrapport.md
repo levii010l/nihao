@@ -98,14 +98,14 @@ en altijd op een **telefoon**.
 ## Testronde 1: Figma-prototype
 
 **Datum:** 01-12-2026
-**Afgenomen door:** [Jullie namen]
+**Afgenomen door:** [thomas blok en sem de jongste]
 
 ### Proefpersonen
 
 | # | Leeftijd / achtergrond | Apparaat | Extern? |
 | --- | --- | --- | --- |
-| P1 | 19 jaar, 1e-jaars Software Developer (andere groep) | iPhone 13 (Safari / Figma app) | ja |
-| P2 | 20 jaar, 1e-jaars Software Developer (andere groep) | Samsung Galaxy S23 (Chrome) | ja |
+| P1 | 19 jaar, 2e-jaars Software Developer (andere groep) | iPhone 13 (Safari / Figma app) | ja |
+| P2 | 17 jaar, 2e-jaars Software Developer (andere groep) | Samsung Galaxy S23 (Chrome) | ja |
 
 ### Resultaten per scenario
 
