@@ -1,3 +1,9 @@
+# Team
+**Atakan** - Database, PHP
+**Levi** - Backend
+**Maurits** - CSS, HTML
+**Youri** - Design
+
 # GLR Beroeps2 Starter
 
 Starter-template voor de module **BEROEPS2: Mobile-First Design Handoff**
